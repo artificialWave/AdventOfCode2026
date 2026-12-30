@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Day 1/">
+    <Project Path="Day1/Day1.csproj" />
+  </Folder>
+  <Folder Name="/Day 2/">
+    <Project Path="Day2.Tests/Day2.Tests.csproj" Id="2fa74f24-b05b-4b3e-9c1b-3bfe33b60f88" />
+    <Project Path="Day2/Day2.csproj" Id="95addba8-4d1e-444b-b1d6-0510fb5515ef" />
+  </Folder>
+</Solution>
